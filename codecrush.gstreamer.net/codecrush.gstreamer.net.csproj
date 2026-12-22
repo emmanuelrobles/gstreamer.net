@@ -13,6 +13,7 @@
         <Description>.NET package for CodeCrush GStreamer integration.</Description>
         <PackageTags>gstreamer;media;dotnet</PackageTags>
         <PackageReadmeFile>README.md</PackageReadmeFile>
+        <PackageIcon>icon.png</PackageIcon>
         <RepositoryType>git</RepositoryType>
         <RepositoryUrl>https://forgejo.codecrush.dev/CodeCrush/codecrush.gstreamer.net</RepositoryUrl>
         <TargetFrameworks>net10.0;net8.0;net9.0</TargetFrameworks>
@@ -66,6 +67,7 @@
     
     <ItemGroup>
       <None Include="README.md" Pack="true" PackagePath="\" />
+      <None Include="../docs/icon.png" Pack="true" PackagePath="\" />
     </ItemGroup> 
     
     <ItemGroup>
