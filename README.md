@@ -1,5 +1,3 @@
-<img src="docs/logo.svg" alt="codecrush.gstreamer logo" width="96" height="96">
-
 # CodeCrush.GStreamer
 
 `CodeCrush.GStreamer` is a .NET package that builds on top of the `gstreamer-sharp` sources shipped inside the upstream GStreamer repository.
